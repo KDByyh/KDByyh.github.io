@@ -1,11 +1,352 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>首页</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>岳宇涵 · KDByyh — 个人主页</title>
+  <meta name="description" content="岳宇涵（KDByyh）的个人主页。2025 级青岛大学德雷克联合学院计算机科学与技术专业，记录学习与开源项目。">
+  <meta name="author" content="岳宇涵">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#061214">
+  <link rel="canonical" href="https://kdbyyh.github.io/">
+  <link rel="me" href="https://github.com/KDByyh">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="岳宇涵 · KDByyh">
+  <meta property="og:title" content="岳宇涵 · KDByyh">
+  <meta property="og:description" content="2025 级青岛大学德雷克联合学院计算机科学与技术专业。记录学习与开源项目。">
+  <meta property="og:url" content="https://kdbyyh.github.io/">
+  <meta property="og:image" content="https://kdbyyh.github.io/assets/img/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="岳宇涵的个人主页封面">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="岳宇涵 · KDByyh">
+  <meta name="twitter:description" content="2025 级青岛大学德雷克联合学院计算机科学与技术专业。记录学习与开源项目。">
+  <meta name="twitter:image" content="https://kdbyyh.github.io/assets/img/og-cover.jpg">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/bg/hero-1920.webp"
+        imagesrcset="assets/bg/hero-960.webp 960w, assets/bg/hero-1920.webp 1920w"
+        imagesizes="100vw">
+  <link rel="stylesheet" href="styles.css">
+
+  <script>
+    // Apply the saved mode before the first paint so there is no flash.
+    (() => {
+      try {
+        if (localStorage.getItem("kdbyyh:mode") === "pure") {
+          document.documentElement.classList.add("is-pure");
+        }
+      } catch (error) {
+        /* localStorage can be unavailable in private / file contexts. */
+      }
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "岳宇涵",
+    "alternateName": "KDByyh",
+    "url": "https://kdbyyh.github.io/",
+    "description": "2025 级青岛大学德雷克联合学院计算机科学与技术专业学生。",
+    "sameAs": ["https://github.com/KDByyh"],
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "青岛大学德雷克联合学院"
+    }
+  }
+  </script>
+
+  <noscript>
+    <style>#modeToggle { display: none; }</style>
+  </noscript>
 </head>
+
 <body>
-    <h1>kdbyyh的个人博客</h1>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <!-- Selected background photograph -->
+  <div class="backdrop" id="backdrop" aria-hidden="true">
+    <img class="backdrop__image"
+         src="assets/bg/hero-1920.webp"
+         srcset="assets/bg/hero-960.webp 960w, assets/bg/hero-1920.webp 1920w"
+         sizes="100vw" alt="" width="1920" height="1200"
+         fetchpriority="high" decoding="async">
+    <div class="backdrop__wash"></div>
+    <div class="backdrop__grain"></div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="site-header__inner">
+      <a class="brand glass" href="#top" aria-label="岳宇涵 · 回到首页">
+        <span class="brand__mark" aria-hidden="true">Y</span>
+        <span class="brand__text">
+          <span class="brand__name">岳宇涵</span>
+          <span class="brand__meta">KDByyh</span>
+        </span>
+      </a>
+
+      <nav class="site-nav glass" aria-label="页面导航">
+        <a href="#about">关于</a>
+        <a href="#work">项目</a>
+        <a href="https://github.com/KDByyh" target="_blank" rel="me noopener noreferrer">
+          GitHub <span class="external-mark" aria-hidden="true">↗</span>
+        </a>
+      </nav>
+
+      <button class="mode-toggle glass" id="modeToggle" type="button"
+              aria-pressed="false" aria-label="切换到纯净模式">
+        <span class="mode-toggle__track" aria-hidden="true">
+          <span class="mode-toggle__thumb"></span>
+        </span>
+        <span class="mode-toggle__label">纯净模式</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="site-main" id="main">
+    <div class="site-content">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero__inner">
+          <div class="glass hero-card">
+            <p class="eyebrow">
+              <span class="eyebrow__dot" aria-hidden="true"></span>
+              HELLO, WORLD
+              <span class="eyebrow__rule" aria-hidden="true"></span>
+              2025
+            </p>
+
+            <h1 class="hero-title" id="hero-title">
+              <span class="hero-title__hello">你好，我是</span>
+              <span class="hero-title__name">岳宇涵</span>
+              <span class="hero-title__handle">KDByyh</span>
+            </h1>
+
+            <p class="hero-card__lead">
+              在青岛大学德雷克联合学院学习计算机科学与技术。用代码把好奇心变成看得见的东西，也把一路学到的东西留在这里。
+            </p>
+
+            <div class="hero-card__actions">
+              <a class="button button--primary" href="https://github.com/KDByyh"
+                 target="_blank" rel="me noopener noreferrer">
+                <svg class="icon" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill="currentColor" d="M12 2C6.48 2 2 6.58 2 12.26c0 4.55 2.87 8.41 6.84 9.77.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.6.69.49A10.28 10.28 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"/>
+                </svg>
+                <span>GitHub 主页</span>
+                <span class="button__arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="button button--ghost" href="#work">
+                <span>看看我的项目</span>
+                <span class="button__arrow" aria-hidden="true">↓</span>
+              </a>
+            </div>
+
+            <dl class="hero-facts">
+              <div class="hero-facts__item">
+                <dt>院校</dt>
+                <dd>青岛大学德雷克联合学院</dd>
+              </div>
+              <div class="hero-facts__item">
+                <dt>专业</dt>
+                <dd>计算机科学与技术</dd>
+              </div>
+              <div class="hero-facts__item">
+                <dt>年级</dt>
+                <dd>2025 级</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero-side" role="group" aria-label="个人资料与近况">
+            <article class="glass profile-card">
+              <div class="profile-card__head">
+                <img class="profile-card__avatar" src="assets/img/avatar.webp" width="64" height="64"
+                     alt="岳宇涵的 GitHub 头像" loading="eager" decoding="async">
+                <div>
+                  <p class="card-kicker">GITHUB</p>
+                  <p class="profile-card__handle">KDByyh</p>
+                </div>
+                <span class="profile-card__status" aria-hidden="true"></span>
+              </div>
+              <p class="profile-card__bio">记录学习，也把用得上的东西做成开源项目。</p>
+              <a class="profile-card__link" href="https://github.com/KDByyh"
+                 target="_blank" rel="me noopener noreferrer">
+                <span>github.com/KDByyh</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+
+            <article class="glass now-card">
+              <p class="card-kicker">NOW</p>
+              <ul class="now-list">
+                <li>
+                  <span class="now-list__dot" aria-hidden="true"></span>
+                  <span class="now-list__body">
+                    <span class="now-list__label">正在学</span>
+                    <strong>C++ · Python · Web</strong>
+                  </span>
+                </li>
+                <li>
+                  <span class="now-list__dot" aria-hidden="true"></span>
+                  <span class="now-list__body">
+                    <span class="now-list__label">正在做</span>
+                    <strong>开源小工具</strong>
+                  </span>
+                </li>
+                <li>
+                  <span class="now-list__dot" aria-hidden="true"></span>
+                  <span class="now-list__body">
+                    <span class="now-list__label">正在写</span>
+                    <strong>学习笔记</strong>
+                  </span>
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about" aria-labelledby="about-title">
+        <div class="glass section-sheet about-sheet">
+          <div class="sheet-heading">
+            <p class="card-kicker">ABOUT</p>
+            <h2 id="about-title">把好奇心，<br>写进代码里。</h2>
+          </div>
+          <div class="about-sheet__body">
+            <p class="about-sheet__lead">
+              我是岳宇涵，一名 2025 级计算机科学与技术专业的学生，目前在青岛大学德雷克联合学院学习。
+            </p>
+            <p class="about-sheet__text">
+              这个主页用来记录学习历程和公开项目。最近在学 C++、Python 与 Web 开发，也在尝试用 AI 工具做一些让日常流程更顺手的小东西。
+            </p>
+            <ul class="chips">
+              <li>C++</li>
+              <li>Python</li>
+              <li>Web</li>
+              <li>AI 工具</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="work" aria-labelledby="work-title">
+        <div class="glass section-heading">
+          <div>
+            <p class="card-kicker">OPEN SOURCE</p>
+            <h2 id="work-title">开源足迹</h2>
+          </div>
+          <p>一些已经公开的小项目，持续更新中。</p>
+        </div>
+
+        <div class="project-grid">
+          <a class="glass project-card" href="https://github.com/KDByyh/video-notes"
+             target="_blank" rel="noopener noreferrer"
+             aria-label="在 GitHub 查看 video-notes 仓库">
+            <span class="project-card__top">
+              <span class="project-card__index">01</span>
+              <span class="project-card__tag">Python · DSH Skill</span>
+            </span>
+            <h3>video-notes</h3>
+            <p>把 B 站和其他视频变成可读的 Markdown 笔记与关键截图，纯本地运行。</p>
+            <span class="project-card__more">查看仓库 <span aria-hidden="true">↗</span></span>
+          </a>
+
+          <a class="glass project-card" href="https://github.com/KDByyh/dsh-skill-picker"
+             target="_blank" rel="noopener noreferrer"
+             aria-label="在 GitHub 查看 dsh-skill-picker 仓库">
+            <span class="project-card__top">
+              <span class="project-card__index">02</span>
+              <span class="project-card__tag">JavaScript · DSH 插件</span>
+            </span>
+            <h3>dsh-skill-picker</h3>
+            <p>为 DeepSeek Harness 精简会话技能目录，只保留这次真正要用的技能。</p>
+            <span class="project-card__more">查看仓库 <span aria-hidden="true">↗</span></span>
+          </a>
+
+          <a class="glass project-card" href="https://github.com/KDByyh/cpp-learningVS"
+             target="_blank" rel="noopener noreferrer"
+             aria-label="在 GitHub 查看 cpp-learningVS 仓库">
+            <span class="project-card__top">
+              <span class="project-card__index">03</span>
+              <span class="project-card__tag">C++</span>
+            </span>
+            <h3>cpp-learningVS</h3>
+            <p>C++ 学习笔记与练习项目，记录基础知识与实践过程。</p>
+            <span class="project-card__more">查看仓库 <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+
+        <div class="section-footer">
+          <a class="glass text-link" href="https://github.com/KDByyh?tab=repositories"
+             target="_blank" rel="noopener noreferrer">
+            在 GitHub 查看全部仓库
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <div class="pure-stage" id="pureStage">
+      <h1 class="sr-only" id="pure-title">纯净模式 · 互动弧形反应堆</h1>
+      <p class="sr-only">移动鼠标或触摸屏幕改变视角，点击画面触发能量脉冲。按 Escape 键或点击右上角按钮返回个人主页。</p>
+      <canvas class="pure-stage__canvas" id="reactorCanvas" aria-hidden="true"></canvas>
+      <div class="reactor-fallback" aria-hidden="true">
+        <svg viewBox="0 0 800 800" role="presentation">
+          <defs>
+            <radialGradient id="fallback-glow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#e8ffff" stop-opacity=".95"/>
+              <stop offset="20%" stop-color="#72eff8" stop-opacity=".6"/>
+              <stop offset="55%" stop-color="#0f7383" stop-opacity=".24"/>
+              <stop offset="100%" stop-color="#021013" stop-opacity="0"/>
+            </radialGradient>
+            <filter id="fallback-blur" x="-40%" y="-40%" width="180%" height="180%">
+              <feGaussianBlur stdDeviation="22"/>
+            </filter>
+          </defs>
+          <rect width="800" height="800" fill="#02090b"/>
+          <circle cx="400" cy="400" r="330" fill="#0a6875" opacity=".32" filter="url(#fallback-blur)"/>
+          <circle cx="400" cy="400" r="285" fill="url(#fallback-glow)" opacity=".75"/>
+          <g fill="none" stroke="#8cf5fb" stroke-linecap="round">
+            <circle cx="400" cy="400" r="300" stroke-opacity=".12"/>
+            <circle cx="400" cy="400" r="258" stroke-opacity=".2" stroke-dasharray="4 18"/>
+            <circle cx="400" cy="400" r="226" stroke-opacity=".45" stroke-dasharray="42 23"/>
+            <circle cx="400" cy="400" r="178" stroke-opacity=".65"/>
+            <circle cx="400" cy="400" r="140" stroke-opacity=".35" stroke-dasharray="17 14"/>
+            <circle cx="400" cy="400" r="80" stroke-opacity=".55"/>
+            <path d="M400 300 L486 452 L314 452 Z" stroke="#e4ffff" stroke-width="7" fill="rgba(198,255,255,.12)"/>
+            <circle cx="400" cy="400" r="42" fill="rgba(228,255,255,.88)" stroke="none"/>
+          </g>
+        </svg>
+      </div>
+      <div class="pure-stage__vignette" aria-hidden="true"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p>© <span id="year">2026</span> 岳宇涵 · KDByyh</p>
+      <div class="site-footer__links">
+        <a href="https://github.com/KDByyh" target="_blank" rel="me noopener noreferrer">GitHub</a>
+        <a href="#top">回到顶部 ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="sr-only" id="status" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript-note">启用 JavaScript 后，可体验纯净模式与互动动画。</div>
+  </noscript>
+
+  <script src="app.js" defer></script>
 </body>
 </html>
