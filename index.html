@@ -31,6 +31,15 @@
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
 
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./assets/js/vendor/three.module.min.js",
+        "three/addons/": "./assets/js/vendor/addons/"
+      }
+    }
+  </script>
+
   <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="assets/bg/hero-1920.webp"
         imagesrcset="assets/bg/hero-960.webp 960w, assets/bg/hero-1920.webp 1920w"
@@ -277,8 +286,9 @@
 
     <div class="pure-stage" id="pureStage">
       <h1 class="sr-only" id="pure-title">纯净模式 · 互动弧形反应堆</h1>
-      <p class="sr-only">移动鼠标或触摸屏幕改变视角，点击画面触发能量脉冲。按 Escape 键或点击右上角按钮返回个人主页。</p>
+      <p class="sr-only">拖拽可旋转视角，滚轮或双指可缩放，右键拖拽可平移，双击可恢复视角。按 R 重启动画，按 Escape 键或点击右上角按钮返回个人主页。</p>
       <canvas class="pure-stage__canvas" id="reactorCanvas" aria-hidden="true"></canvas>
+      <canvas class="pure-stage__hud" id="reactorHud" aria-hidden="true"></canvas>
       <div class="reactor-fallback" aria-hidden="true">
         <svg viewBox="0 0 800 800" role="presentation">
           <defs>
@@ -307,7 +317,6 @@
           </g>
         </svg>
       </div>
-      <div class="pure-stage__vignette" aria-hidden="true"></div>
     </div>
   </main>
 

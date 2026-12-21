@@ -9,6 +9,7 @@
   const modeLabel = modeToggle.querySelector(".mode-toggle__label");
   const pureStage = document.getElementById("pureStage");
   const reactorCanvas = document.getElementById("reactorCanvas");
+  const reactorHud = document.getElementById("reactorHud");
   const siteContent = document.querySelector(".site-content");
   const footer = document.querySelector(".site-footer");
   const brand = document.querySelector(".brand");
@@ -162,6 +163,7 @@
 
     if (!reactor) {
       reactor = module.createReactor(reactorCanvas, {
+        hudCanvas: reactorHud,
         reducedMotion: reduceMotion.matches,
         onFirstFrame: () => {
           pureStage.classList.add("is-ready");
