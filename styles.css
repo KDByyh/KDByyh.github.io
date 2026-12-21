@@ -507,30 +507,6 @@ ul {
   transform: translateY(2px);
 }
 
-.text-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 11px 18px;
-  border-radius: 999px;
-  color: var(--text);
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  text-decoration: none;
-  transition: color 0.25s, border-color 0.25s, transform 0.35s var(--ease-out);
-}
-
-.text-link:hover {
-  color: #ffffff;
-  border-color: rgba(255, 255, 255, 0.55);
-  transform: translateY(-2px);
-}
-
-.text-link:active {
-  transform: translateY(0) scale(0.985);
-}
-
 /* --------------------------------------------------------------------------
    Hero
    -------------------------------------------------------------------------- */
@@ -934,7 +910,7 @@ ul {
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 14px;
 }
 
@@ -1029,12 +1005,6 @@ ul {
 
 .project-card:hover .project-card__more > span {
   transform: translate(2px, -2px);
-}
-
-.section-footer {
-  display: flex;
-  justify-content: flex-end;
-  padding: 25px 4px 0;
 }
 
 /* --------------------------------------------------------------------------
@@ -1299,14 +1269,6 @@ html.is-switching *::after {
     align-items: stretch;
   }
 
-  .project-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .project-card:last-child {
-    grid-column: 1 / -1;
-    min-height: 230px;
-  }
 }
 
 @media (max-width: 860px) {
@@ -1405,9 +1367,7 @@ html.is-switching *::after {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .project-card,
-  .project-card:last-child {
-    grid-column: auto;
+  .project-card {
     min-height: 250px;
   }
 
@@ -1417,10 +1377,6 @@ html.is-switching *::after {
 
   .sheet-heading h2 {
     font-size: clamp(2.1rem, 10vw, 3rem);
-  }
-
-  .section-footer {
-    justify-content: flex-start;
   }
 
   .site-footer {
